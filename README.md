@@ -3,7 +3,7 @@
 
 一款独立全栈研发的安卓移动端实时通讯与个性化空间社交应用，完整覆盖 **Android 原生客户端（响应式总线 / AndroidKeyStore 硬件加密）、WebRTC 实时音视频通话、Socket.IO 持久化 IM、Jetpack Media3 双轨流媒体空间、Node.js 高可用后端与云端生产部署**。
 
-> 📱 **真机体验包（v1.1.0 最新版，国内免代理直连）**：推荐前往 [蒲公英高速安装页](https://www.pgyer.com/linkchat-android) 扫码下载，或点击前往 GitHub [Releases 发布页](https://github.com/mingmingch31/StarLinkChat/releases/latest) 获取最新签名安装包 `LinkChat-v1.1.0.apk`（后端已部署于阿里云香港 HTTPS/WSS 节点）。
+> 📱 **真机体验包（v1.1.0 最新版，国内免代理直连）**：推荐前往 [蒲公英高速安装页](https://www.pgyer.com/linkchat-android) 扫码下载(下载密码2026)，或点击前往 GitHub [Releases 发布页](https://github.com/mingmingch31/StarLinkChat/releases/latest) 获取最新签名安装包 `LinkChat-v1.1.0.apk`（后端已部署于阿里云香港 HTTPS/WSS 节点）。
 ---
 
 ## 📸 实机运行截图 / App Screenshots
