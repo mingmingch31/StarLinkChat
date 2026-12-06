@@ -1,10 +1,9 @@
-# 🌌 StarLinkChat（星链终端）
-基于 Kotlin + WebRTC + Jetpack Media3 + Node.js + MySQL + 阿里云 OSS 的全栈实时音视频通讯与个性化视频封面空间平台
+# 🌌 LinkChat（原 StarLinkChat / 星链终端）v1.1.0
+基于 Kotlin (Coroutines / Flow) + WebRTC + Jetpack Media3 + Node.js + MySQL 8.0 + 阿里云 OSS 的全栈实时音视频通讯与个性化视频封面空间平台
 
-一款独立全栈研发的安卓移动端实时通讯与个性化空间社交应用，完整覆盖 **Android 原生客户端、WebRTC 音视频通话、Socket.IO 持久化 IM、Jetpack Media3 流媒体空间、Node.js 高可用后端与云端生产部署**。
+一款独立全栈研发的安卓移动端实时通讯与个性化空间社交应用，完整覆盖 **Android 原生客户端（响应式总线 / AndroidKeyStore 硬件加密）、WebRTC 实时音视频通话、Socket.IO 持久化 IM、Jetpack Media3 双轨流媒体空间、Node.js 高可用后端与云端生产部署**。
 
-> 📱 **真机体验包（Release APK）**：请点击右侧或此处前往 [Releases 发布页](https://api.zyw.ltd/downloads/StarLinkChat-v1.0.0.apk) 下载最新签名安装包 `StarLinkChat-v1.0.0.apk`（后端已部署于阿里云香港 HTTPS 节点，国内网络免代理直连）。
-
+> 📱 **真机体验包（v1.1.0 最新版，国内免代理直连）**：推荐前往 [蒲公英高速安装页](https://www.pgyer.com/linkchat-android) 扫码下载，或点击前往 GitHub [Releases 发布页](https://github.com/mingmingch31/StarLinkChat/releases/latest) 获取最新签名安装包 `LinkChat-v1.1.0.apk`（后端已部署于阿里云香港 HTTPS/WSS 节点）。
 ---
 
 ## 📸 实机运行截图 / App Screenshots
